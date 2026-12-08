@@ -1,0 +1,425 @@
+{
+  "name": "Mashrafi Alam Kajol",
+  "site_url": "https://mashrafi-kajol.github.io/",
+  "description": "Mashrafi Alam Kajol's personal website: who I am, what I work on, and how to reach me.",
+  "photo": "assets/uploads/photo-20261208-144309.jpg",
+  "photo_alt": "Portrait of Mashrafi Alam Kajol",
+  "bio": [
+    "Hardware Security Researcher | Ph.D. Candidate | Graduate Research Assistant",
+    "Ph.D. candidate at the University of New Hampshire, researching hardware security and privacy-preserving computing at the intersection of circuit design, intelligent sensing, and edge AI. Experienced in analog/mixed-signal design, ASIC/IP verification, SRAM validation, and FPGA prototyping."
+  ],
+  "looking": "",
+  "links": [
+    {
+      "label": "mashrafialam.kajol@unh.edu",
+      "url": "mailto:mashrafialam.kajol@unh.edu"
+    },
+    {
+      "label": "Linkedin",
+      "url": "https://www.linkedin.com/in/mashrafi-alam-kajol/"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=h5pVhk0AAAAJ&hl=en"
+    }
+  ],
+  "news": [
+    {
+      "date": "Nov 2026",
+      "text": "**Best Poster Award, 33rd ACM Conference on Computer and Communications Security (CCS), 2026, The Hague, The Netherlands.** [https://www.sigsac.org/ccs/CCS2026/program/awards.html](#p-poster)"
+    },
+    {
+      "date": "Aug 2026",
+      "text": "**Passed Ph.D. Candidacy exam**"
+    },
+    {
+      "date": "June 2025",
+      "text": "**Awarded DAC Young Fellow, Design Automation Conference (DAC), 2025, San Francisco, CA.**"
+    },
+    {
+      "date": "April 2025",
+      "text": "**Received Best Poster Award-3rd Place for people’s choices, New England Hardware Security Day, 2025, Massachusetts Institute of Technology, Cambridge, MA.**"
+    },
+    {
+      "date": "Aug 2024",
+      "text": "**Served as an Orientation Leader (OL) at Office of International Students and Scholars (OISS), 2024.**"
+    },
+    {
+      "date": "Sept 2023",
+      "text": "**Passed Ph.D. Qualifier exam**"
+    }
+  ],
+  "publications_note": "",
+  "publications": [
+    {
+      "id": "poster",
+      "title": "POSTER: CUAD: CSI-Assisted Ultrasonic Attack Detection using Multimodal ISAC System",
+      "title_url": "https://dl.acm.org/doi/abs/10.1145/3830454.3846442",
+      "authors": "**Mashrafi Kajol**, William Lu, Qiaoyan Yu",
+      "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3830454.3846442"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-161809.jpg"
+      }
+    },
+    {
+      "id": "poster2",
+      "title": "DICS: Demographic-Invariant Cross-Synthesis Method for Privacy-Preservation in Speech Processing",
+      "title_url": "https://link.springer.com/chapter/10.1007/978-3-032-33260-8_15",
+      "authors": "Nishanth Chennagouni, **Mashrafi Kajol**, Qiaoyan Yu",
+      "venue": "IFIP Annual Conference on Data and Applications Security and Privacy, 2026",
+      "links": [
+        {
+          "label": "Lecture Notes in Computer Science",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-032-33260-8_15"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-161600.jpg"
+      }
+    },
+    {
+      "id": "poster3",
+      "title": "From Uncertainty to Insight: Exploring Circuit-Level Privacy Preservation for Healthcare Applications",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/11604903",
+      "authors": "**Mashrafi Kajol**, Nishanth Chennagouni, Wei Lu, Qiaoyan Yu",
+      "venue": "2026 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11604903"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/poster-20261208-161427.jpg"
+      }
+    },
+    {
+      "id": "poster4",
+      "title": "Poster: PainNOVA: Privacy-Aware Voice-Based Pain-Level Detection",
+      "title_url": "https://dl.acm.org/doi/abs/10.1145/3719027.3760717",
+      "authors": "Andrew Lu, **Mashrafi Kajol**, Wei Lu, Dean Sullivan",
+      "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS) ",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3719027.3760717"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-160731.jpg"
+      }
+    },
+    {
+      "id": "securityunderthe",
+      "title": "Security under the lens: Vulnerabilities in in-sensor computing systems",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/11240763",
+      "authors": "**Mashrafi Kajol**, Wei Lu, Qiaoyan Yu",
+      "venue": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11240763"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-160348.jpg"
+      }
+    },
+    {
+      "id": "s2fam",
+      "title": "S2FAM: Signal-slowdown-based Fault Attack Mitigation Method for Secure Multi-tenant FPGA",
+      "title_url": "https://dl.acm.org/doi/full/10.1145/3756013",
+      "authors": "Sandeep Sunkavilli, **Mashrafi Alam Kajol**, Qiaoyan Yu",
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, Volume 21, Issue 3, 2025",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/full/10.1145/3756013"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-160058.jpg"
+      }
+    },
+    {
+      "id": "invisibleleaks",
+      "title": "Invisible leaks: Covert channel exploitation in in-sensor computing system",
+      "title_url": "https://dl.acm.org/doi/full/10.1145/3716368.3735259",
+      "authors": "**Mashrafi Kajol**, Md Abdullah Al Rumon, Shehjar Sadhu, Suparna Veeturi, Dharma Rane, Dhaval Solanki, Kunal Mankodiya, Wei Lu, Qiaoyan Yu",
+      "venue": "Proceedings of the Great Lakes Symposium on VLSI 2025",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/full/10.1145/3716368.3735259"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-160136.jpg"
+      }
+    },
+    {
+      "id": "securitychalleng",
+      "title": "Security challenges toward in-sensor computing systems",
+      "title_url": "https://dl.acm.org/doi/full/10.1145/3716368.3735176",
+      "authors": "**Mashrafi Kajol**, Nishanth Chennagouni, Wei Lu, Qiaoyan Yu",
+      "venue": "Proceedings of the Great Lakes Symposium on VLSI 2025",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/full/10.1145/3716368.3735176"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-155629.jpg"
+      }
+    },
+    {
+      "id": "featuredrivenapp",
+      "title": "An On-chip Sensor Placement Strategy For Mitigation Framework Against Voltage-Drop Attack",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/11043985",
+      "authors": "**Mashrafi Alam Kajol**, Sandeep Sunkavilli, Qiaoyan Yu",
+      "venue": "2025 IEEE International Symposium on Circuits and Systems (ISCAS)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11043985"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-155126.jpg"
+      }
+    },
+    {
+      "id": "featuredrivenapp2",
+      "title": "Feature-driven approximate computing for wearable health-monitoring systems",
+      "title_url": "https://dl.acm.org/doi/abs/10.1145/3649476.3658719",
+      "authors": "Nishanth Chennagouni, **Mashrafi Kajol**, Diliang Chen, Dongpeng Xu, Qiaoyan Yu",
+      "venue": "Proceedings of the Great Lakes Symposium on VLSI 2024 ",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3649476.3658719"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-154845.jpg"
+      }
+    },
+    {
+      "id": "handsonprojector",
+      "title": "Hands-on Project Oriented Cybersecurity Education for High School Students",
+      "title_url": "https://ieeexplore.ieee.org/document/10664924",
+      "authors": "Qiaoyan Yu, Sandeep Sunkavilli, **Mashrafi Alam Kajol**, Mohammad Monjur, Nishanth Chennagouni, Diliang Chen, Karen Jin",
+      "venue": "2024 IEEE Integrated STEM Education Conference (ISEC)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/document/10664924"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-154816.jpg"
+      }
+    },
+    {
+      "id": "ahdlam",
+      "title": "AHD-LAM: A new mitigation method against voltage-drop attacks in multi-tenant FPGAs",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/10409460",
+      "authors": "**Mashrafi Alam Kajol**, Sandeep Sunkavilli, Qiaoyan Yu",
+      "venue": "2023 Asian Hardware Oriented Security and Trust Symposium (AsianHOST)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10409460"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-153948.jpg"
+      }
+    },
+    {
+      "id": "attackresilientt",
+      "title": "ChatGPT vs. Bard: a comparative study",
+      "title_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/eng2.12890",
+      "authors": "Imtiaz Ahmed, Ayon Roy, **Mashrafi Kajol**, Uzma Hasan, Partha Protim Datta, Md Rokonuzzaman Reza",
+      "venue": "Engineering Reports",
+      "links": [
+        {
+          "label": "Willey Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/eng2.12890"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/attackresilientt-20261208-154102.jpg"
+      }
+    },
+    {
+      "id": "attackresilientt2",
+      "title": "A circuit-level solution for secure temperature sensor",
+      "title_url": "https://www.mdpi.com/1424-8220/23/12/5685",
+      "authors": "**Mashrafi Alam Kajol**, Mohammad Mezanur Rahman Monjur, Qiaoyan Yu",
+      "venue": "Sensors 2023, 23(12), 5685",
+      "links": [
+        {
+          "label": "Sensors",
+          "url": "https://www.mdpi.com/1424-8220/23/12/5685"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-153316.jpg"
+      }
+    },
+    {
+      "id": "attackresilientt3",
+      "title": "Attack-Resilient Temperature Sensor Design",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/10182133",
+      "authors": "**Mashrafi Alam Kajol**, Qiaoyan Yu",
+      "venue": "2023 IEEE International Symposium on Circuits and Systems (ISCAS)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10182133"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/attackresilientt-20261208-152310.jpg"
+      }
+    },
+    {
+      "id": "hardwaresecurity",
+      "title": "Hardware security in advanced manufacturing",
+      "title_url": "https://dl.acm.org/doi/abs/10.1145/3526241.3530829",
+      "authors": "Mohammad Monjur, Joshua Calzadillas, **Mashrafi Kajol**, Qiaoyan Yu",
+      "venue": "Proceedings of the Great Lakes Symposium on VLSI 2022",
+      "links": [
+        {
+          "label": "ACM Digital Library",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3526241.3530829"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/hardwaresecurity-20261208-152727.jpg"
+      }
+    },
+    {
+      "id": "alowprofileandwi",
+      "title": "A Low-profile and Wideband Microstrip Antenna with Wide-Octagonal Slots",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/9401888",
+      "authors": "**Mashrafi Alam Kajol**, Md Hossam-E-Haider, Zarin T Pulam",
+      "venue": "SoutheastCon 2021",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9401888"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/alowprofileandwi-20261208-151709.jpg"
+      }
+    },
+    {
+      "id": "designandimpleme",
+      "title": "Design and Implementation of a Control System for CanSat Comeback Mission with Ground Station Communication Link",
+      "title_url": "https://ieeexplore.ieee.org/abstract/document/9230735/",
+      "authors": "**Mashrafi Alam Kajol,** Md Raduanul Alam Riad, Maliha Kabir, AAM Shah Sadman, Md Hossam-E-Haider",
+      "venue": "2020 IEEE Region 10 Symposium (TENSYMP)",
+      "links": [
+        {
+          "label": "IEEE Explore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9230735/"
+        }
+      ],
+      "summary": "",
+      "media": {
+        "kind": "image",
+        "image": "assets/uploads/paper-20261208-151217.jpg"
+      }
+    }
+  ],
+  "current_work": "",
+  "experience": [
+    {
+      "role": "Graduate Research Assistant",
+      "place": "University of New Hampshire",
+      "when": "Jan 2022-Present",
+      "details": "Conducting hardware security research focused on security and privacy preservation in in-sensor computing (ISC) systems, attack-resilient sensor design, and voltage-drop attack detection and mitigation in multi-tenant FPGAs."
+    },
+    {
+      "role": "Graduate Teaching Assistant",
+      "place": "University of New Hampshire",
+      "when": "Aug 2025 - Dec 2025",
+      "details": "Guided freshman students in fundamental electrical and computer engineering concepts, STEM innovation, and engineering design through hands-on learning and project-based activities."
+    },
+    {
+      "role": "Graduate Teaching Assistant",
+      "place": "University of New Hampshire",
+      "when": "Aug 2022- Aug 2023",
+      "details": "Guided junior-level electrical and computer engineering students in analog circuit design, simulation, experimental testing, and debugging, with an emphasis on active and passive circuits and FET-based circuit applications."
+    },
+    {
+      "role": "Circuit Design and Test Engineer",
+      "place": "Ulkasemi Limited",
+      "when": "Dec 2020 - Jan 2022",
+      "details": "Worked on ASIC/IP design and verification, analog and mixed-signal circuit design, and SRAM IP validation across six GlobalFoundries technology nodes (12–130 nm), focusing on power, performance, and area (PPA) optimization, post-silicon validation, and tapeout support."
+    }
+  ],
+  "education": [
+    {
+      "bold": "Ph.D. in Electrical and Computer Engineering",
+      "rest": "University of New Hampshire",
+      "when": "2028"
+    },
+    {
+      "bold": "Master of Engineering in Electrical and Computer Engineering",
+      "rest": "University of New Hampshire",
+      "when": "2026"
+    },
+    {
+      "bold": "Bachelor of Science in Electrical, Electronic and Communication Engineering",
+      "rest": "Bangladesh University of Professionals",
+      "when": "2020"
+    }
+  ],
+  "updated": "December 2026",
+  "cv_file": "cv.pdf"
+}
